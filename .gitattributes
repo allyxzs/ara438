@@ -1,0 +1,8 @@
+*.rs text linguist-language=Rust
+*.toml text
+*.md text
+*.svg text linguist-generated=false
+*.gif binary
+*.png binary
+bin/ara438 text eol=lf
+Makefile text eol=lf
